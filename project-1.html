@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee Shop Hub | Roseanne Atchivara</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">Roseanne Atchivara</a>
+      <ul class="nav">
+        <li><a href="index.html">About</a></li>
+        <li><a href="skills.html">Skills &amp; Experience</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <p class="eyebrow"><a href="projects.html">&larr; All projects</a></p>
+      <h1>Coffee Shop Hub: Custom Orders Page</h1>
+      <ul class="tags"><li>Node.js</li><li>Express</li><li>Handlebars</li><li>TypeORM</li><li>MySQL</li></ul>
+    </section>
+
+    <section>
+      <h2>Overview</h2>
+      <p>Coffee Shop Hub was a team web application for a coffee shop built for the CWEB 280 Midterm Project. The app had six sections:</p>
+      <ul>
+        <li>Login, Register, and Profile Page</li>
+        <li>Menu Page</li>
+        <li>Showcase and Image Upload Page</li>
+        <li>Reviews Page</li>
+        <li>Contact Page</li>
+        <li>Custom Orders Page</li>
+      </ul>
+      <p>Each of the six students was in charge of one section. I was tasked to do the Custom Orders page where customers request catering orders from the menu. The goal was a working order form that validated input, saved orders to the database, and showed the customer a receipt page.</p>
+    </section>
+
+    <section>
+      <h2>Process</h2>
+      <p>I built the page with Node.js, Express, Handlebars, and TypeORM on a MySQL database. I used express-validator for the form checks.</p>
+      <p>Database: I designed two Entities, Order and OrderItems</p>
+      <p>Each OrderItem saves the price at the time of the order so old receipts stay accurate if menu prices change later. The form groups menu items by category and checks for 24 hours’ notice, sensible quantities, and at least one item.</p>
+      <p>The hardest problems came from working on a shared codebase. Each student had to ensure that their code will work together seamlessly, so proactive communication and group planning were essential. Express turned my numbered form fields into arrays, so I had to rename the fields to keep each item’s quantity matched to the right menu item. I also handled Git merges that had to keep shared files intact, traced bugs that started in other teammates’ sections (e.g. Price precision error and missing database relationships).</p>
+    </section>
+
+    <section>
+      <h2>Results &amp; impact</h2>
+      <p>The page works from start to finish. A customer picks items, gets clear error messages if something is wrong, and sees a receipt once the order is saved. I applied what I learned in the course like how to design related database tables, validate user input properly, and debug code that I didn’t write. I also presented my section in a mock client meeting. In hindsight, I would keep the quantities a customer typed when the form shows an error.</p>
+    </section>
+
+    <section class="evidence">
+      <h2>Evidence</h2>
+      <figure>
+        <img src="assets/images/coffee-order-form.png" alt="Custom Orders form" onerror="this.onerror=null;this.src='assets/images/placeholder.svg'">
+        <figcaption>Order form</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/images/coffee-order-errors.png" alt="Custom Orders form showing validation errors" onerror="this.onerror=null;this.src='assets/images/placeholder.svg'">
+        <figcaption>Order form with validation errors</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/images/coffee-receipt.png" alt="Order receipt page" onerror="this.onerror=null;this.src='assets/images/placeholder.svg'">
+        <figcaption>Receipt page</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/images/coffee-entities.png" alt="Order and OrderItem entity code" onerror="this.onerror=null;this.src='assets/images/placeholder.svg'">
+        <figcaption>Code snippet of the database entities</figcaption>
+      </figure>
+      <p>custom_orders branch on the team’s repository (private repository)</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>
+        <a href="mailto:at.se@hotmail.com">at.se@hotmail.com</a>
+        <a href="https://www.linkedin.com/in/roseanne-atchivara-451909103">LinkedIn</a>
+        <a href="https://github.com/atchivara">GitHub</a>
+      </p>
+      <p>&copy; 2026 Roseanne Atchivara.</p>
+    </div>
+  </footer>
+</body>
+</html>
